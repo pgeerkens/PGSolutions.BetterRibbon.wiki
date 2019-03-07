@@ -8,19 +8,19 @@ As this page undergoes initial construction, it will be mostly a bullet list of 
 
 A **better ribbon** provides the ability to dynamically, and easily, customize functionality, labels and descriptive text for controls at runtime; as each workbook acquires focus in turn. Here the Customizable Group of the Add-In Ribbon is hidden as a new workbook is opened.
 
-![Customizable Group hidden as new workbook opened](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/dev/Images/Ribbon-1.PNG)
+![Customizable Group hidden as new workbook opened](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/master/Images/Ribbon-1.PNG)
 
 Opening up the Single Button Demo workbook shows the Customizable Group with one activated button:
 
-![Customizable Group after opening Single Button demo.](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/dev/Images/Ribbon-2.PNG)
+![Customizable Group after opening Single Button demo.](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/master/Images/Ribbon-2.PNG)
 
-Opening up the fule Ribbon Demonstration workbook now shows three additional controls; a toggle button and two more (action) buttons.
+Opening up the full Ribbon Demonstration workbook now shows three additional controls; a toggle button and two more (action) buttons.
 
-![](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/dev/Images/Ribbon-3.PNG)
+![](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/master/Images/Ribbon-3.PNG)
 
 The remaining (deactivated and normally hidden for this workbook) controls of the Customizable Group are now shown by pressing the toggle button:
 
-![](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/dev/Images/Ribbon-4.PNG)
+![](https://github.com/pgeerkens/PGSolutions.BetterRibbon/blob/master/Images/Ribbon-4.PNG)
 
 ### Generic callbacks simplify Ribbon construction
 
